@@ -18,11 +18,17 @@ gem "thruster", require: false
 
 gem "image_processing", "~> 1.2"
 
+gem "view_component"
+
 group :development, :test do
   gem "bundler-audit", require: false
   gem "brakeman", require: false
+  gem 'capybara'
+  gem "factory_bot_rails"
+  gem 'pry'
   gem "rubocop-rails-omakase", require: false
   gem "rspec-rails"
+  gem 'selenium-webdriver'
   gem "shoulda-matchers"
 end
 
