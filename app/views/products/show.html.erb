@@ -1,0 +1,41 @@
+<div class="py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row -mx-4">
+            <div class="md:flex-1 px-4">
+                <div class="h-[230px] rounded-lg mb-4">
+                    <%= image_tag @product.image_url, alt: @product.name %>
+                </div>
+
+            </div>
+            <div class="md:flex-1 px-4">
+              <h2 class="text-2xl font-bold   mb-2"><%= @product.name %></h2>
+
+              <div class="flex mb-4">
+                  <div class="mr-4">
+                      <span class="font-bold">Price:</span>
+                      <span><%= number_to_currency(@product.selling_price) %></span>
+                  </div>
+                  <div>
+                      <span class="font-bold">Availability:</span>
+                      <span>In Stock</span>
+                  </div>
+              </div>
+              <div class="mb-4">
+                <span class="font-bold">Select Quantity:</span>
+                <%= render 'shared/counter' %>
+              </div>
+              <div class="mb-4">
+                <span class="font-bold">Product Description:</span>
+                <p class="text-gray-600 dark:text-gray-300 text-md mt-2">
+                    <%= @product.description %>
+                </p>
+              </div>
+              <div class="flex -mx-2 mb-4">
+                <div class="w-1/2 px-2">
+                  <button class="w-full bg-purple-400 text-white py-2 px-4 rounded-full font-bold hover:bg-orange-600">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+        </div>
+    </div>
+</div>
