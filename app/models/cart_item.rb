@@ -1,4 +1,4 @@
 class CartItem < ApplicationRecord
-  belongs_to :cart, optional: false
-  belongs_to :product, optional: false
+  belongs_to :cart
+  belongs_to :product
 end
